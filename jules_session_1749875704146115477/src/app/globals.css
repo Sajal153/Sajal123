@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0C0705;
+  --foreground: #F4ECD8;
+  --color-gold-accent: #C9A227;
+  --color-gold-light: #D8B65C;
+  --color-wood-dark: #120A07;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-brand-gold: #C9A227;
+  --color-brand-gold-light: #D8B65C;
+  --color-brand-dark-wood: #120A07;
+  --color-brand-espresso: #0C0705;
+  --font-sans: var(--font-poppins);
+  --font-serif: var(--font-playfair);
+  --font-cinzel: var(--font-cinzel);
+  --font-marcellus: var(--font-marcellus);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-poppins), sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom premium scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0C0705;
+}
+::-webkit-scrollbar-thumb {
+  background: #C9A22733;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C9A22766;
+}
+
+/* Luxury card glows and highlights */
+.luxury-card-glow {
+  position: relative;
+  overflow: hidden;
+}
+.luxury-card-glow::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgba(201, 162, 39, 0.1);
+  pointer-events: none;
+  transition: border-color 0.5s ease;
+}
+.luxury-card-glow:hover::after {
+  border-color: rgba(201, 162, 39, 0.4);
+}

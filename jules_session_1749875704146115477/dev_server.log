@@ -1,0 +1,18 @@
+
+> temp-next@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.11 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+✓ Ready in 520ms
+
+○ Compiling / ...
+ GET / 200 in 6.4s (next.js: 5.0s, application-code: 1303ms)
+ GET /hotels 200 in 890ms (next.js: 607ms, application-code: 283ms)
+ GET /resorts 200 in 1013ms (next.js: 742ms, application-code: 271ms)
+ GET /farmhouse 200 in 732ms (next.js: 522ms, application-code: 210ms)
+ GET /tours-travels-transport 200 in 673ms (next.js: 440ms, application-code: 233ms)
+ GET /real-estate 200 in 904ms (next.js: 537ms, application-code: 367ms)
+ GET /about 200 in 766ms (next.js: 486ms, application-code: 280ms)
+ GET /contact 200 in 692ms (next.js: 512ms, application-code: 180ms)
