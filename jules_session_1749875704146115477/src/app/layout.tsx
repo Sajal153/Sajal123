@@ -1,23 +1,17 @@
 import type { Metadata } from "next";
-import { Cinzel, Playfair_Display, Marcellus, Poppins } from "next/font/google";
+import { Cinzel, Playfair_Display, Poppins } from "next/font/google";
 import "./globals.css";
 
 const cinzel = Cinzel({
   variable: "--font-cinzel",
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800", "900"],
+  weight: ["400", "600", "700", "800", "900"],
 });
 
 const playfairDisplay = Playfair_Display({
   variable: "--font-playfair",
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800", "900"],
-});
-
-const marcellus = Marcellus({
-  variable: "--font-marcellus",
-  subsets: ["latin"],
-  weight: ["400"],
+  weight: ["400", "600", "700", "800", "900"],
 });
 
 const poppins = Poppins({
@@ -27,8 +21,9 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Chandni Group | A Legacy of Luxury, Across Every Journey",
-  description: "Chandni Group is a multi-vertical luxury conglomerate operating across Hotels, Resorts, Farmhouses, Tours, Travels & Transport, and Real Estate. Experience heritage, premium services, and Indian-luxury.",
+  title: "Rasoi Raja | Taste of Village - B2B Spice & Masala Dealer Hub",
+  description: "Partner with Rasoi Raja, India's leading ₹10 fixed-rate packaged spice brand from Indore, MP. FSSAI certified masalas, spices & powders for dealers, distributors & retailers.",
+  keywords: ["Rasoi Raja", "Spices", "Masala Dealer", "Indore Spices", "B2B Spice Supplier", "Fix Rate Masala", "Distributor Opportunity"],
   icons: {
     icon: "/favicon.ico",
   },
@@ -40,11 +35,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      className={`${cinzel.variable} ${playfairDisplay.variable} ${marcellus.variable} ${poppins.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col bg-stone-950 text-stone-100 font-sans selection:bg-amber-500/30 selection:text-amber-200">
+    <html lang="en">
+      <body
+        className={`${poppins.variable} ${playfairDisplay.variable} ${cinzel.variable} antialiased bg-[#FFFDF9] text-[#1A1615]`}
+      >
         {children}
       </body>
     </html>
